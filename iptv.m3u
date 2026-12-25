@@ -1112,10 +1112,10 @@ tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrlOIwQQlCaHEvIo
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/1200.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH6Gh08kSbkAAhadjeS0Sitp0GrKemBX6hGA&s" group-title="MOVIES",MBC 2
-https://telfazalive.com/channels/mbc-2-live-streaming-online|webfulldig
+https://telfazalive.com/channels/mbc-2-live-streaming-online|webdeskfulldig
 
 #EXTINF:-1 group-title="MOVIES",MBC MAX
-https://telfazalive.com/channels/mbc-max-live-streaming-online|wefulldig
+https://tv.alfrsantv.com/2020/10/mbc-max-live.html|wefulldig
 
 #EXTINF:-1 group-title="MOVIES",MBC ACTION
 https://babaktv.com/mbc-action/|webfulldig
