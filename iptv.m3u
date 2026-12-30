@@ -89,47 +89,6 @@ https://anacon.org/app/chans/cy/smilecyimage.php|webfulldig
 
 #------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",RIK 1
-http://213.7.216.229:8888/udp/239.23.0.1:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",RIK 2
-http://213.7.216.229:8888/udp/239.23.0.2:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",ERT COSMOS
-http://213.7.216.229:8888/udp/239.23.0.3:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",EURONEWS
-http://213.7.216.229:8888/udp/239.23.0.4:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",RIK HD
-http://213.7.216.229:8888/udp/239.23.0.5:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",ANT1
-http://213.7.216.229:8888/udp/239.23.6.1:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",OMEGA
-http://213.7.216.229:8888/udp/239.23.6.2:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",SIGMA
-http://213.7.216.229:8888/udp/239.23.6.3:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",ALPHA
-http://213.7.216.229:8888/udp/239.23.5.1:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",PLUS
-http://213.7.216.229:8888/udp/239.23.6.4:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",EXTRA
-http://213.7.216.229:8888/udp/239.23.6.5:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",CAPITAL
-http://213.7.216.229:8888/udp/239.23.6.6:1234
-
-#EXTINF:-1 group-title="CYPRUS CHANNELS - SERVER CYTA",VERGINA
-http://213.7.216.229:8888/udp/239.23.5.1:1234
-
-#------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 #EXTINF:0 group-title="CYPRUS RADIO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxHnaWaaJdA6kcQC7csWhsnYI-bwv5BTIWrg&s",MIX FM 
 
 http://eco.onestreaming.com:8127
@@ -209,34 +168,25 @@ http://185.110.242.208:8085/;stream.mp3
 #-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeOzv8exNMDYIoYCW1XUfw2_YK73sH2MxP2g&s"group-title="GREEK CHANNELS",ERT1 HD
-https://anacon.org/app/chans/gr/ert1s2image.php|webfulldig
+https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUutENMLhcuCg4vyMgo2MXunBfDn5bMho4gg&s" group-title="GREEK CHANNELS",ERT2 SPORT
-https://anacon.org/app/chans/gr/ert2s2image.php|webfulldig
+https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/3840px-ERT3_logo_2020.svg.png" group-title="GREEK CHANNELS",ERT3|Ροή 1
-https://ert-live.ascdn.broadpeak.io/bpk-tv/ERT3/default/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/3840px-ERT3_logo_2020.svg.png" group-title="GREEK CHANNELS",ERT3|Ροή 2
-https://anacon.org/app/chans/gr/ert3s2image.php|webfulldig
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/3840px-ERT3_logo_2020.svg.png" group-title="GREEK CHANNELS",ERT3
+https://ert-live.siliconweb.com/bpk-tv/ERT3/default/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrYJUeDaJcxZPcN0Rc8aVYJMfkXJupjceWHw&s" group-title="GREEK CHANNELS",ALPHA TV|Ροή 1
 https://www.alphatv.gr/live/|webfulldig
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrYJUeDaJcxZPcN0Rc8aVYJMfkXJupjceWHw&s" group-title="GREEK CHANNELS",ALPHA TV|Ροή 2
-http://edge02.cdn.omxx.net/live/gr/gr/unit/alpha_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrYJUeDaJcxZPcN0Rc8aVYJMfkXJupjceWHw&s" group-title="GREEK CHANNELS",ALPHA TV|Ροή 3
-https://anacon.org/app/chans/gr/alphaimage.php|webfulldig
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdvGo7voK38jrpm6_p4LxFHz0hFwTXg95BNw&s" group-title="GREEK CHANNELS",SKAI TV|Ροή 1
-https://skai-live-gr.siliconweb.com/media/cambria4/index_media_bitrate2000K_avc1_mp4a.m3u8
+https://skai-live-drm.siliconweb.com/skaidrm/en2/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdvGo7voK38jrpm6_p4LxFHz0hFwTXg95BNw&s" group-title="GREEK CHANNELS",SKAI TV|Ροή 2
 https://skai-live.siliconweb.com/media/cambria4/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdvGo7voK38jrpm6_p4LxFHz0hFwTXg95BNw&s" group-title="GREEK CHANNELS",SKAI TV|Ροή 3
-https://anacon.org/app/chans/gr/skaiimage.php|webfulldig
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFED_TRWko-LbGDvT_MouEUmi5rsuRtg61Q&s" group-title="GREEK CHANNELS", STAR TV|Ροή 1
 https://livestar.siliconweb.com/media/star4/star4newhd.m3u8
@@ -244,32 +194,23 @@ https://livestar.siliconweb.com/media/star4/star4newhd.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFED_TRWko-LbGDvT_MouEUmi5rsuRtg61Q&s" group-title="GREEK CHANNELS", STAR TV|Ροή 2
 https://lakatamia.tv/app/chans/gr/stargreece.php|webfulldig
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nBI-Cpb5zeZqlXeZUyJNOTW-DTt6irO65Q&s" tvg-id="ANT1 TV" tvg-name="ANT1 TV" group-title="GREEK CHANNELS",ANT1 TV|Ροή 1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nBI-Cpb5zeZqlXeZUyJNOTW-DTt6irO65Q&s" tvg-id="ANT1 TV" tvg-name="ANT1 TV" group-title="GREEK CHANNELS",ANT1 TV
 https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nBI-Cpb5zeZqlXeZUyJNOTW-DTt6irO65Q&s" tvg-id="ANT1 TV" tvg-name="ANT1 TV" group-title="GREEK CHANNELS",ANT1 TV|Ροή 2
-http://edge02.cdn.omxx.net/live/gr/gr/unit/ant1_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2nBI-Cpb5zeZqlXeZUyJNOTW-DTt6irO65Q&s" tvg-id="ANT1 TV" tvg-name="ANT1 TV" group-title="GREEK CHANNELS",ANT1 TV|Ροή 2
-https://anacon.org/app/chans/gr/ant1image.php|webfulldig
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7o6Md2eaUuWxsd7mh-38GSskLSmtFIqystw&s" group-title="GREEK CHANNELS",MAK TV|Ροή 1
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7o6Md2eaUuWxsd7mh-38GSskLSmtFIqystw&s" group-title="GREEK CHANNELS",MAK TV
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7o6Md2eaUuWxsd7mh-38GSskLSmtFIqystw&s" group-title="GREEK CHANNELS",MAK TV|Ροή 2
-https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK-avc1_8000000=1141144780.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.clipartmax.com/png/middle/432-4327115_24-open-tv-rh-protothema-gr-tv-clip-art-tv-channel-open.png" group-title="GREEK CHANNELS",OPEN TV|Ροή 1
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.clipartmax.com/png/middle/432-4327115_24-open-tv-rh-protothema-gr-tv-clip-art-tv-channel-open.png" group-title="GREEK CHANNELS",OPEN TV|Ροή 2
-https://anacon.org/app/chans/gr/openimage.php|webfulldig
+https://liveopen.siliconweb.com/openTvLive/liveopen/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-boroRWrobwTBLkxHJgUhuKYEDs5P0qWckQ&s" group-title="GREEK CHANNELS",MEGA TV HD|Ροή 1
 https://embed.vindral.com/?core.channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670|webview zoom=200 scroll=0,400
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-boroRWrobwTBLkxHJgUhuKYEDs5P0qWckQ&s" group-title="GREEK CHANNELS",MEGA TV HD|Ροή 2
-https://lakatamia.tv/app/chans/gr/megaimage.php|webfulldig
+https://streamcdnh3-c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/chunklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS6OCZgEbqD2yHM9eEILcP1LxbXS1pTBW__g&s" group-title="GREEK CHANNELS",VOULI TV|Ροή 1
 https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/Vouli_World/default/index.mpd
@@ -445,7 +386,10 @@ https://verginanews.gr:8443/hls_live/stream1.m3u8
 #------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLHm7RiaBeO_HwipqiZ8LokpFNhk45eAe6jw&s" group-title="MUSIC CHANNELS",MAD TV
-https://www.mad.gr/mad-tv-player/|webdeskfulldig
+https://www.mad.gr/mad-tv-player/|webfulldig
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLHm7RiaBeO_HwipqiZ8LokpFNhk45eAe6jw&s" group-title="MUSIC CHANNELS",MAD WORLD
+https://ellastvmax.gotdns.com/freetv/madworldtv/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkLfZf266CSR5qQAkNLUMO94JZUGGJShkSrg&s" group-title="MUSIC CHANNELS",PANIK TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/chunklist_w1127824718.m3u8
@@ -1118,13 +1062,16 @@ tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrlOIwQQlCaHEvIo
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/1200.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH6Gh08kSbkAAhadjeS0Sitp0GrKemBX6hGA&s" group-title="MOVIES",MBC 2
-https://telfazalive.com/channels/mbc-2-live-streaming-online|webdeskfulldig
+https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc2|webdeskfulldig
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH6Gh08kSbkAAhadjeS0Sitp0GrKemBX6hGA&s" group-title="MOVIES",MBC 2
+https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc2|webview
 
 #EXTINF:-1 group-title="MOVIES",MBC MAX
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-max/b628d2bbaee0431a17859963edf2975f/index.mpd
 
 #EXTINF:-1 group-title="MOVIES",MBC MAX
-https://telfazalive.com/channels/mbc-max-live-streaming-online|webview, zoom (0,200)
+https://telfazalive.com/channels/mbc-max-live-streaming-online|webview zoom (0,200)
 
 #EXTINF:-1 group-title="MOVIES",MBC ACTION
 https://babaktv.com/mbc-action/|webfulldig
@@ -1169,6 +1116,9 @@ http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Babes_TV.svg/revision/latest?cb=20211001144154" group-title="ADULT CHANNELS - SERVER",BABES TV
 http://233d3515.kazmazpaz.ru/iptv/NX4R48ZBQKCMCF/2161/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Blacked.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="ADULT CHANNELS - SERVER",BLACKED
+http://eb4b8dcf.kablakaka.ru/iptv/NX4R48ZBQKCMCF/6178/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.genius.com/b1b20723e4076683787277ba0489a892.300x300x1.jpg" group-title="ADULT CHANNELS - SERVER",BRATTY SIS
 http://233d3515.kazmazpaz.ru/iptv/NX4R48ZBQKCMCF/12161/manifest.m3u8
